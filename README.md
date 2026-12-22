@@ -1,5 +1,7 @@
 # Eodly MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-layergen-eodly-mcp-23189a27/badge.svg)](https://www.tensorblock.co/mcp/servers/github-layergen-eodly-mcp-23189a27)
+
 Read your team's sourced end-of-day reports and roster from any MCP client. Sign in with your Eodly account, or use an Eodly API key.
 
 **Sign in (OAuth):** `https://eodly.io/mcp` (Streamable HTTP, nothing to install, works on every Eodly plan including the free one; a founder or lead approves the connection). **With an API key:** `https://eodly.io/api/mcp` (send `Authorization: Bearer eodly_sk_...`), or locally with `npx @eodly/mcp` (stdio) and `EODLY_API_KEY` set to a key created in the app under Settings, Developer, API keys. **Tools:** `whoami`, `list_reports`, `get_report`, `list_team`. **MCP Apps:** report tools render as an interactive card in hosts that support the UI extension. Read-only, and scoped to one organization.
